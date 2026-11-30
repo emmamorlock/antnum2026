@@ -25,7 +25,7 @@
    </teiHeader>
    <text>
       <front>
-         <head>Mini typologie d'analyse</head>
+         <!-- définition des unités narratives -->
          <interpGrp resp="#EM" type="narrativeUnits">
             <interp xml:id="scene">Scène, action : bleu pâle</interp>
             <interp xml:id="commentaire">Commentaire morale : orange</interp>
