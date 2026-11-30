@@ -27,18 +27,11 @@
       <body>
          <div type="book" n="9">
             <div type="passage" n="379-414">
-               <pb
+              <!-- <pb
                   facs="https://upload.wikimedia.org/wikipedia/commons/0/0d/Plate_6-_Ulysses_driving_a_burning_stake_into_Polyphemus%27_eye_Met_DP885436.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original&amp;width=800"/>
-               <head>Odyssée 9, vers 379-414</head>
+               --><head>Odyssée 9, vers 379-414</head>
                <!-- structure narrative -->
-               <figure>
-                  <head>Planche 6 : Ulysse enfonçant un pieu ardent dans l'œil de Polyphème</head>
-                  <figDesc>Imprimé. Bartolomeo Crivellari, dessinateur intermédiaire ; Domenico Maria Fratta, d'après Pellegrino Tibaldi (Metropolitan
-                     Museum of Art, n° d'inv. 62.602.525(1))</figDesc>
-                  <graphic width="400px"
-                     url="https://upload.wikimedia.org/wikipedia/commons/0/0d/Plate_6-_Ulysses_driving_a_burning_stake_into_Polyphemus%27_eye_Met_DP885436.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original&amp;width=200"
-                  />
-               </figure>
+               
                <p>
                   <seg ana="#scene">
                      <lb/>Partout sur la paupière et le sourcil grillait l’ardeur
@@ -86,6 +79,11 @@
          </div>
       </body>
       <back>
+         <figure facs="https://upload.wikimedia.org/wikipedia/commons/0/0d/Plate_6-_Ulysses_driving_a_burning_stake_into_Polyphemus%27_eye_Met_DP885436.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original&amp;width=800">
+            <head>Planche 6 : Ulysse enfonçant un pieu ardent dans l'œil de Polyphème</head>
+            <figDesc>Imprimé. Bartolomeo Crivellari, dessinateur intermédiaire ; Domenico Maria Fratta, d'après Pellegrino Tibaldi (Metropolitan
+               Museum of Art, n° d'inv. 62.602.525(1))</figDesc>
+         </figure>
          <head>Mini typologie d'analyse</head>
          <interpGrp resp="#EM" type="narrativeUnits">
             <interp xml:id="scene">Scène, action : bleu pâle</interp>
