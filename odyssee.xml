@@ -44,8 +44,8 @@
             <div type="passage" n="379-414">
                <!-- l'image de wikimedia commons est liée à l'élément pb ("page beginings") via l'attribut @facs cf. https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/technical/fr -->
               
-               <pb facs="https://commons.wikimedia.org/wiki/Special:FilePath/Plate_6-_Ulysses_driving_a_burning_stake_into_Polyphemus%27_eye_Met_DP885436.jpg"/>
-               
+               <pb
+                  facs="https://upload.wikimedia.org/wikipedia/commons/0/0d/Plate_6-_Ulysses_driving_a_burning_stake_into_Polyphemus%27_eye_Met_DP885436.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original&amp;width=800"/>
                <head>Odyssée 9, vers 379-414</head>
                <!-- structure narrative -->
                <p>
