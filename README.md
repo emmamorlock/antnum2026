@@ -1,2 +1,2 @@
 # antnum2026
-exo seance 3
+fichiers xml pour les exercices (séances 3 et 4)
